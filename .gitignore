@@ -1,0 +1,15 @@
+# Already extracted source archives - skip to avoid bloat
+*.zip
+*.rar
+
+# System & editor
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.swp
+*.swo
+*~
+
+# Python
+__pycache__/
+*.pyc
